@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>DetergentLabel Local v1.0.1 — EU/UK Reg. 648/2004 Annex VII Prepress &amp; Ingredient Sheets</title>
+  <meta name="description" content="100% browser-local EU/UK Regulation (EC) No 648/2004 Annex VII A/B/C/D &amp; Annex VIa detergent prepress generator: 1:1 mm DeviceCMYK PDF, dosage icon tables, 2023/1545 80 fragrance allergens, Annex VII C medical PDF &amp; Annex VII D static HTML.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://detergentlabel.deepfundai.com/">
+  <meta property="og:title" content="DetergentLabel Local v1.0.1 — EU/UK Reg. 648/2004 Annex VII Prepress">
+  <meta property="og:description" content="Zero-upload browser-local EU/UK 648/2004 detergent label prepress: 18 Annex VII A classes, 2023/1545 80 allergens, Annex VIa phosphorus gate, 1:1 mm DeviceCMYK PDF, Annex VII C medical datasheet &amp; Annex VII D HTML.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://detergentlabel.deepfundai.com/">
+  <meta property="og:image" content="https://detergentlabel.deepfundai.com/assets/og-detergentlabel.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DetergentLabel Local v1.0.1 — EU/UK Reg. 648/2004 Annex VII Prepress">
+  <meta name="twitter:description" content="Zero-upload browser-local EU/UK 648/2004 detergent label prepress: 18 Annex VII A classes, 2023/1545 80 allergens, Annex VIa phosphorus gate, 1:1 mm DeviceCMYK PDF &amp; Annex VII C/D sheets.">
+  <meta name="twitter:image" content="https://detergentlabel.deepfundai.com/assets/og-detergentlabel.png">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%2256%22%20height%3D%2256%22%20rx%3D%2210%22%20fill%3D%22%230F294A%22%20stroke%3D%22%230E7490%22%20stroke-width%3D%224%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2229%22%20font-family%3D%22Helvetica%2CArial%2Csans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22900%22%20text-anchor%3D%22middle%22%20fill%3D%22%23FFFFFF%22%3E648%3C%2Ftext%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20font-family%3D%22Helvetica%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20font-weight%3D%22800%22%20text-anchor%3D%22middle%22%20fill%3D%22%237DD3FC%22%3EANNEX%20VII%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="./css/detergentlabel.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-mark">648/2004</span>
+        <div>
+          <span class="brand-title">DetergentLabel Local v1.0.1</span>
+          <span class="brand-sub">EU/UK Regulation (EC) No 648/2004 Annex VII A/B/C/D &amp; Annex VIa — 100% Browser-Local DeviceCMYK Prepress</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary">
+        <a class="nav-pill active" href="./">648/2004 Workbench</a>
+        <a class="nav-pill" href="./batch-csv/">Batch CSV (100 SKUs)</a>
+        <a class="nav-pill" href="./eu-648-guide/">EU/UK 648 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section class="kpi-strip" aria-label="Live Compliance Metrics">
+      <div class="kpi-card"><div class="kpi-label">Compliance Gate</div><div class="kpi-val" id="kpi-gate">READY</div></div>
+      <div class="kpi-card"><div class="kpi-label">Annex VIa Phosphorus</div><div class="kpi-val" id="kpi-phosphorus">0.000 g</div></div>
+      <div class="kpi-card"><div class="kpi-label">2.5 mmol Wash Count</div><div class="kpi-val" id="kpi-washes">—</div></div>
+      <div class="kpi-card"><div class="kpi-label">Min Font / Color Space</div><div class="kpi-val" id="kpi-font">6.4 pt · DeviceCMYK</div></div>
+    </section>
+
+    <div class="workbench">
+      <div class="col">
+        <section class="card">
+          <h2>1. Presets, Jurisdiction &amp; Trim Geometry</h2>
+          <div class="preset-bar mb-10">
+            <button type="button" class="btn accent btn-sm" data-preset="eu_laundry_heavy">EU Laundry 4.5 kg (EN+DE)</button>
+            <button type="button" class="btn accent btn-sm" data-preset="uk_dishwasher_tabs">UK Dishwasher 12-Place</button>
+            <button type="button" class="btn accent btn-sm" data-preset="eu_surface_cleaner">EU Surface Spray (FR+EN)</button>
+            <label class="btn btn-sm" for="input-import-json">Import JSON<input id="input-import-json" type="file" accept=".json,application/json" class="hidden"></label>
+          </div>
+          <div class="grid-2">
+            <div class="field"><label for="f-market">Jurisdiction / Allergen Regime</label><select id="f-market"></select></div>
+            <div class="field"><label for="f-productType">Detergent Type (Annex VII B &amp; VIa)</label><select id="f-productType"></select></div>
+            <div class="field"><label for="f-primaryLang">Primary Label Language</label><select id="f-primaryLang"></select></div>
+            <div class="field"><label for="f-secondaryLang">Bilingual Secondary Language</label><select id="f-secondaryLang"></select></div>
+            <div class="field"><label for="f-skuId">SKU / Internal Code</label><input id="f-skuId" type="text"></div>
+            <div class="field"><label for="f-productName">Product Name (Art. 11(2)(a))</label><input id="f-productName" type="text"></div>
+            <div class="field"><label for="f-tradeName">Trade Name (Optional)</label><input id="f-tradeName" type="text"></div>
+            <div class="field"><label for="f-proofPaper">Proof Sheet Paper</label><select id="f-proofPaper"><option value="A4">ISO A4 (210 x 297 mm)</option><option value="LETTER">US Letter (8.5 x 11 in)</option></select></div>
+            <div class="field"><label for="f-labelWidthMm">Label Trim Width (mm, 70-210)</label><input id="f-labelWidthMm" type="text"></div>
+            <div class="field"><label for="f-labelHeightMm">Label Trim Height (mm, 80-297)</label><input id="f-labelHeightMm" type="text"></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>2. Article 11(2) Responsible Party, Medical Desk &amp; Public URL</h2>
+          <div class="grid-2">
+            <div class="field"><label for="f-responsibleName">Responsible Party Name</label><input id="f-responsibleName" type="text"></div>
+            <div class="field"><label for="f-responsiblePhone">Responsible Party Phone</label><input id="f-responsiblePhone" type="text"></div>
+            <div class="field span-all"><label for="f-responsibleAddress">Responsible Party Full Address</label><input id="f-responsibleAddress" type="text"></div>
+            <div class="field"><label for="f-medicalEmail">Medical Datasheet Email (Art. 11(2)(c))</label><input id="f-medicalEmail" type="text"></div>
+            <div class="field"><label for="f-medicalPhone">Medical Datasheet Phone</label><input id="f-medicalPhone" type="text"></div>
+            <div class="field span-all"><label for="f-medicalAddress">Medical Datasheet Address (Art. 9(3))</label><input id="f-medicalAddress" type="text"></div>
+            <div class="field span-all"><label for="f-publicWebsiteUrl">Annex VII D Public Ingredient Website URL</label><input id="f-publicWebsiteUrl" type="text"></div>
+            <div class="field span-all"><label for="f-instructionsNote">Usage Instructions / Precautions (Art. 11(3))</label><input id="f-instructionsNote" type="text"></div>
+          </div>
+          <div class="check-row"><label><input id="f-includeQr" type="checkbox"> Render pure-vector DeviceCMYK QR code for Annex VII D URL</label></div>
+        </section>
+
+        <section class="card">
+          <h2>3. Formulation Ingredients (Annex VII A / C / D · Integer ppm)</h2>
+          <div class="preset-bar mb-8">
+            <button type="button" class="btn btn-sm primary" id="btn-add-ing">+ Add Ingredient Row</button>
+            <select id="quick-allergen" class="quick-select" aria-label="Quick add EU/UK fragrance allergen"></select>
+            <button type="button" class="btn btn-sm" id="btn-add-allergen">+ Add Allergen (&gt;0.01%)</button>
+            <select id="quick-preservative" class="quick-select" aria-label="Quick add INCI preservative"></select>
+            <button type="button" class="btn btn-sm" id="btn-add-preservative">+ Add Preservative</button>
+          </div>
+          <div class="table-scroll">
+            <table class="ing-table">
+              <thead><tr><th>Annex VII A Class</th><th>Role</th><th>% w/w</th><th>Chemical / IUPAC</th><th>INCI Name</th><th>CAS</th><th>Ph.Eur.</th><th></th></tr></thead>
+              <tbody id="ing-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card" id="sec-dosage">
+          <h2>4. Annex VII B Dosage Table &amp; Annex VIa Phosphorus Gate</h2>
+          <div class="grid-3">
+            <div class="field"><label for="f-netQty">Net Content Qty</label><input id="f-netQty" type="text"></div>
+            <div class="field"><label for="f-doseUnit">Dose / Net Unit</label><select id="f-doseUnit"><option value="ml">ml</option><option value="g">g</option><option value="tablets">tablets</option></select></div>
+            <div class="field"><label for="f-densityGPerMl">Density (g/ml, liquids)</label><input id="f-densityGPerMl" type="text"></div>
+            <div class="field"><label for="f-claimedWashes">Claimed Standard Washes</label><input id="f-claimedWashes" type="text"></div>
+            <div class="field"><label for="f-phosphorusContentPct">Total Elemental P (% w/w)</label><input id="f-phosphorusContentPct" type="text"></div>
+            <div class="field" id="wrap-cycleMode"><label for="f-cycleMode">Wash Cycle Process</label><select id="f-cycleMode"><option value="1_cycle">1-cycle (main wash)</option><option value="2_cycle">2-cycle (pre-wash + main)</option></select></div>
+          </div>
+
+          <div id="laundry-dosage-panel">
+            <h3>3x3 Water Hardness x Soil Matrix (Standard Load: 4.5 kg Heavy / 2.5 kg Light)</h3>
+            <div class="table-scroll">
+              <table class="dose-table">
+                <thead><tr><th>Water Hardness</th><th>Lightly soiled</th><th>Normally soiled</th><th>Heavily soiled</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Soft</strong></td><td><input id="f-doseSoftLight" type="text"></td><td><input id="f-doseSoftNormal" type="text"></td><td><input id="f-doseSoftHeavy" type="text"></td></tr>
+                  <tr><td><strong>Medium (2.5 mmol)</strong></td><td><input id="f-doseMedLight" type="text"></td><td><input id="f-doseMedNormal" type="text"></td><td><input id="f-doseMedHeavy" type="text"></td></tr>
+                  <tr><td><strong>Hard (Annex VIa)</strong></td><td><input id="f-doseHardLight" type="text"></td><td><input id="f-doseHardNormal" type="text"></td><td><input id="f-doseHardHeavy" type="text"></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="check-row"><label><input id="f-hasMeasuringCup" type="checkbox"> Measuring cup included (declare capacity &amp; S/M/H markings)</label></div>
+            <div class="grid-2 mt-8" id="cup-fields">
+              <div class="field"><label for="f-cupCapacity">Cup Capacity</label><input id="f-cupCapacity" type="text"></div>
+              <div class="field"><label for="f-cupMarkingsNote">Cup S/M/H Markings</label><input id="f-cupMarkingsNote" type="text"></div>
+            </div>
+          </div>
+
+          <div id="dishwasher-dosage-panel" class="hidden mt-10">
+            <h3>Automatic Dishwasher Dosage (12 Place Settings · Main Cycle · &lt;0.3 g P)</h3>
+            <div class="grid-3">
+              <div class="field"><label for="f-dwDoseQty">Standard Dose Qty</label><input id="f-dwDoseQty" type="text"></div>
+              <div class="field"><label for="f-dwDoseUnit">Dose Unit</label><select id="f-dwDoseUnit"><option value="tablets">tablets</option><option value="g">g</option><option value="ml">ml</option></select></div>
+              <div class="field"><label for="f-dwTabletWeightG">Tablet Weight (g)</label><input id="f-dwTabletWeightG" type="text"></div>
+            </div>
+            <div class="field mt-8"><label for="f-dwWaterNote">Soft / Medium / Hard Water Provision</label><input id="f-dwWaterNote" type="text"></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="col">
+        <section class="card">
+          <h2>Live Compliance Audit &amp; Vector Prepress Preview</h2>
+          <div id="gate-box" class="gate-box ok">Checking compliance...</div>
+          <div id="warn-box" class="warn-box hidden"></div>
+
+          <div class="tab-bar mt-12">
+            <button type="button" class="tab-btn active" data-tab="svg">1:1 mm Vector Label</button>
+            <button type="button" class="tab-btn" data-tab="annexA">Annex VII A Text</button>
+            <button type="button" class="tab-btn" data-tab="annexC">Annex VII C (Medical)</button>
+            <button type="button" class="tab-btn" data-tab="annexD">Annex VII D (Public)</button>
+          </div>
+          <div id="tab-svg"><div class="svg-frame" id="preview-stage"></div></div>
+          <div id="tab-annexA" class="hidden"><pre class="code-pre" id="preview-annexA"></pre></div>
+          <div id="tab-annexC" class="hidden"><div class="table-scroll"><table class="batch-table"><thead><tr><th>IUPAC</th><th>INCI</th><th>CAS</th><th>Band</th></tr></thead><tbody id="preview-annexC"></tbody></table></div></div>
+          <div id="tab-annexD" class="hidden"><pre class="code-pre" id="preview-annexD"></pre></div>
+
+          <div class="export-grid">
+            <button type="button" class="btn primary" id="btn-pdf-print">Download 1:1 CMYK Print PDF</button>
+            <button type="button" class="btn primary" id="btn-pdf-proof">Download A4 / Letter Proof PDF</button>
+            <button type="button" class="btn accent" id="btn-svg-label">Download 1:1 mm Vector SVG</button>
+            <button type="button" class="btn accent" id="btn-pdf-annexC">Download Annex VII C Medical PDF</button>
+            <button type="button" class="btn" id="btn-html-annexD">Download Annex VII D Public HTML</button>
+            <button type="button" class="btn" id="btn-export-json">Export Formula State JSON</button>
+          </div>
+          <div class="status-line" id="export-status">100% browser-local execution (CSP connect-src 'none'). Zero formula data leaves your device.</div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-note">
+    <div><strong>DetergentLabel Local v1.0.1</strong> — Offline EU/UK Regulation (EC) No 648/2004 Annex VII A/B/C/D &amp; Annex VIa prepress utility. Per Art. 11(1), this tool does not replace CLP (EC) 1272/2008 hazard classification, GHS pictograms, UFI/PCN poison centre notifications, or BPR (EU) 528/2012 biocidal authorisation. Not legal advice.</div>
+    <div class="mt-8">&copy; 2026 DeepFundAI &middot; Original Work. All Rights Reserved. Unauthorized mirroring, scraping, or redistribution is prohibited.</div>
+  </footer>
+  <script type="module" src="./js/app-main.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "appName": "DetergentLabel Local",
+  "version": "1.0.1",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "proUnlocked": false,
+  "freeCsvRowLimit": 100,
+  "standards": [
+    "EU/UK Regulation (EC) No 648/2004 on Detergents — Article 11, Annex VIa Phosphorus Limits (0.5 g Laundry / 0.3 g Dishwasher), and Annex VII Parts A, B, C & D (incl. 907/2006, 1336/2008, 259/2012 & UK S.I. 2019/672)",
+    "Commission Regulation (EU) 2023/1545 Fragrance Allergen Expansion (80 Active EU-EEA INCI Entries from 2026-07-31; Hard-Blocks EU-Banned Lilial & Lyral) vs. UK-GB 24-Entry SCCNFP Regime; Transition Context for Regulation (EU) 2026/405 (2029-09-23)",
+    "Native DeviceCMYK 1:1 mm Vector Prepress PDF & Proof (6-Language WinAnsi EN/DE/FR/ES/IT/NL, Dosage Pictogram Matrix, Optional Vector QR), 1:1 SVG, Annex VII C Medical Datasheet PDF/HTML, Annex VII D Zero-Tracker Public Ingredient HTML & Offline RFC4180 Batch CSV (<= 100 SKUs)"
+  ],
+  "regulatoryBoundaryNotice": "Independent Offline Prepress Tool (Free Local Preview · salesEnabled: false) · Not affiliated with, endorsed by, certified by, or approved by the European Commission, ECHA, UK OPSS/HSE, or any EU/UK market surveillance authority. Covers Regulation (EC) No 648/2004 detergent labelling, dosage tables, Annex VIa phosphorus thresholds, and Annex VII C/D ingredient sheets only — per Article 11(1), it does NOT replace CLP Regulation (EC) No 1272/2008 hazard classification, GHS pictograms, UFI/PCN poison-centre notifications, Biocidal Products Regulation (EU) No 528/2012 (BPR) authorisation, or qualified legal advice."
+}
